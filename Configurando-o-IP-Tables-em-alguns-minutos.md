@@ -210,7 +210,6 @@ Para automatizar, cria-se um arquivo em <CODE>/etc/init.d/firewall</CODE> com o 
   #
   # Exemplo de script Firewall Pessoal para GNU/Linux 2.6.x e iptables
   #
-  # por Jose' Messias Alves da Silva
   #
   #
   
