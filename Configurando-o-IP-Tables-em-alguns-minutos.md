@@ -1,11 +1,4 @@
 <H1>Implementando em 10 minutos um Firewall Pessoal via iptables</H1>
-
-<P>
-<B><em>Colaboração: José Messias Alves da Silva</em></B>
-</P>
-<P>
-<B><em>Data de Publicação: 02 de abril de 2008</em></B>
-</P>
 <P>
 Atualmente, vivemos em uma contínua guerra virtual, onde tentativas de invasão são frequentes não só em ambientes corporativos como também em ambientes domésticos. Assim, pretende-se mostrar aqui como se pode implementar um pequeno <em>firewall</em> pessoal como base no <CODE>iptables</CODE>, o filtro de pacotes instalado por padrão em todas as distribuições de GNU/Linux, com o intuito de aumentar a segurança das estações de trabalho de usuários domésticos. Para tanto, utilizar-se-á apenas a tabela <CODE>filter</CODE> do <CODE>iptables</CODE>, visto que para este caso as demais tabelas são desnecessárias.
 </P>
