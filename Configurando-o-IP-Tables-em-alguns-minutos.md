@@ -119,22 +119,6 @@ Permitir a <CODE>localhost</CODE> acesso a tudo
 </PRE>
 
 <P>
-Permitir todas conexões tcp estabelecidas e já relacionadas a alguma conexão para a máquina
-</P>
-
-<PRE>
-  iptables -A INPUT -p tcp -m state --state ESTABLISHED,RELATED -j ACCEPT
-</PRE>
-
-<P>
-Permitir acesso pelo protocolo udp apenas para o servidor DNS, supondo que este seja 192.168.0.1
-</P>
-
-<PRE>
-  iptables -A INPUT -p udp -s 192.168.0.1 -j ACCEPT
-</PRE>
-
-<P>
 Permitir acesso SSH apenas a partir do IP 192.168.0.10
 </P>
 
@@ -162,18 +146,6 @@ Negar todas as novos conexões tcp a partir de máquinas remotas, registrando as
   iptables -A INPUT -p tcp -m state --state NEW -j LOG
   
   iptables -A INPUT -p tcp -m state --state NEW -j DROP
-  
-</PRE>
-
-<P>
-Bloquear a porta 80 do servdior web Apache da máquina e, da mesma forma, também registrar as tentativas de conexão.
-</P>
-
-<PRE>
-  
-  iptables -A INPUT -p tcp -s 0/0 --dport 80 -j LOG
-  
-  iptables -A INPUT -p tcp -s 0/0 --dport 80 -j DROP
   
 </PRE>
 
