@@ -44,6 +44,9 @@ Para tanto, pode-se fazer uso das ferramentas <CODE>netstat</CODE> ou <CODE>nmap
 <P>
 Tendo <CODE>nmap</CODE> instalado na máquina, pode-se executar o seguinte comando para identificar os serviços e portas abertas na estação:
 </P>
+<PRE>
+  # ifconfig
+</PRE>
 
 <PRE>
   # nmap -sS Nome_da_sua_Maquina  ou Seu_endereco_IP
