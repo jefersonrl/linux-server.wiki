@@ -48,6 +48,8 @@ Tendo <CODE>nmap</CODE> instalado na máquina, pode-se executar o seguinte coman
   # ifconfig
 </PRE>
 
+<img src="https://github.com/jefersonrl/linux-server/blob/master/img/Snap%202018-08-28%20at%2008.41.09.png">
+
 <PRE>
   # nmap -sS Nome_da_sua_Maquina  ou Seu_endereco_IP
 </PRE>
